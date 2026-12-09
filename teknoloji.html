@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Teknoloji Dünyası | Günümüzde Teknoloji</title>
+    <!-- Aynı CSS dosyasını bu sayfaya da bağladım, böylece tasarım aynı kalıyor -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ---------- ÜST KISIM VE MENÜ (ana sayfadakiyle aynı) ---------- -->
+    <header>
+        <div class="logo">Teknoloji <span>Dünyası</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <!-- Bu sayfadayız, o yüzden "aktif" sınıfı bu linkte -->
+                <li><a href="teknoloji.html" class="aktif">Günümüzde Teknoloji</a></li>
+                <li><a href="yapay-zeka.html">Yapay Zeka</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- ---------- BANNER ---------- -->
+    <div class="banner">
+        <h1>Günümüzde Teknoloji</h1>
+        <p>Teknoloji hayatımızın neresinde? Gelin birlikte bakalım.</p>
+    </div>
+
+
+    <!-- ---------- ANA İÇERİK ---------- -->
+    <main>
+
+        <!-- 1. BÖLÜM: Giriş -->
+        <section>
+            <h2>Teknoloji Hayatımızın Merkezinde</h2>
+            <p>
+                Birkaç on yıl önce bilgisayar sadece büyük şirketlerde ve üniversitelerde
+                bulunan pahalı bir makineydi. Bugün ise cebimizde taşıdığımız telefonlar,
+                o eski bilgisayarlardan binlerce kat daha güçlü.
+            </p>
+            <p>
+                Teknoloji artık sadece bir araç değil; iletişim kurma, öğrenme, çalışma,
+                alışveriş yapma ve eğlenme şeklimizi tamamen değiştiren bir yaşam biçimi haline geldi.
+            </p>
+        </section>
+
+
+        <!-- 2. BÖLÜM: Resim + yazı yan yana -->
+        <section>
+            <h2>Akıllı Telefonlar</h2>
+            <div class="yan-yana">
+                <div>
+                    <p>
+                        Akıllı telefonlar günümüzün en yaygın teknolojik cihazıdır. Tek bir cihazla:
+                    </p>
+                    <!-- class="liste": CSS'te bu listeye özel boşluk verdim -->
+                    <ul class="liste">
+                        <li>Görüntülü konuşma yapabiliyoruz,</li>
+                        <li>Banka işlemlerimizi halledebiliyoruz,</li>
+                        <li>Fotoğraf ve video çekip anında paylaşabiliyoruz,</li>
+                        <li>Harita ile kaybolmadan yolumuzu bulabiliyoruz,</li>
+                        <li>Online derslere katılabiliyoruz.</li>
+                    </ul>
+                </div>
+                <img src="images/telefon.svg" alt="Akıllı telefon çizimi">
+            </div>
+        </section>
+
+
+        <!-- 3. BÖLÜM: Kartlarla teknoloji alanları -->
+        <section>
+            <h2>Hayatımızı Değiştiren Teknolojiler</h2>
+
+            <div class="kartlar">
+                <div class="kart">
+                    <h3>İnternet</h3>
+                    <p>
+                        Bilgiye saniyeler içinde ulaşmamızı sağlar. Haber, eğitim, iş ve
+                        sosyal hayat artık büyük ölçüde internet üzerinden yürüyor.
+                    </p>
+                </div>
+
+                <div class="kart">
+                    <h3>Bulut Teknolojisi</h3>
+                    <p>
+                        Fotoğraflarımızı ve dosyalarımızı kendi cihazımız yerine internetteki
+                        sunucularda saklamamızı sağlar. Telefon kaybolsa bile dosyalar kaybolmaz.
+                    </p>
+                </div>
+
+                <div class="kart">
+                    <h3>Nesnelerin İnterneti (IoT)</h3>
+                    <p>
+                        Akıllı saatler, akıllı ampuller, robot süpürgeler... Eşyalar artık
+                        internete bağlanıp birbiriyle konuşabiliyor.
+                    </p>
+                </div>
+
+                <div class="kart">
+                    <h3>Elektrikli Araçlar</h3>
+                    <p>
+                        Benzin yerine elektrikle çalışan, yazılımı internetten güncellenebilen
+                        otomobiller her geçen gün yaygınlaşıyor.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 4. BÖLÜM: Tablo -->
+        <section>
+            <h2>Dün ve Bugün</h2>
+            <p>Teknolojinin bazı işleri nasıl değiştirdiğini basit bir tabloyla gösterdim:</p>
+
+            <!-- table: tablo, tr: satır, th: başlık hücresi, td: normal hücre -->
+            <table>
+                <tr>
+                    <th>Yapılan İş</th>
+                    <th>Eskiden</th>
+                    <th>Bugün</th>
+                </tr>
+                <tr>
+                    <td>Haberleşme</td>
+                    <td>Mektup, sabit telefon</td>
+                    <td>Mesajlaşma uygulamaları, görüntülü arama</td>
+                </tr>
+                <tr>
+                    <td>Müzik dinleme</td>
+                    <td>Kaset, CD</td>
+                    <td>Müzik uygulamaları</td>
+                </tr>
+                <tr>
+                    <td>Yol bulma</td>
+                    <td>Kağıt harita</td>
+                    <td>Navigasyon uygulamaları</td>
+                </tr>
+                <tr>
+                    <td>Alışveriş</td>
+                    <td>Sadece mağazadan</td>
+                    <td>Online alışveriş siteleri</td>
+                </tr>
+            </table>
+        </section>
+
+
+        <!-- 5. BÖLÜM: Olumsuz yanlar -->
+        <section>
+            <h2>Teknolojinin Diğer Yüzü</h2>
+            <p>
+                Teknolojinin pek çok faydası olsa da dikkat etmemiz gereken bazı noktalar da var:
+            </p>
+            <ul class="liste">
+                <li><strong>Ekran bağımlılığı:</strong> Gün içinde saatlerce telefona bakmak sağlığımızı etkileyebilir.</li>
+                <li><strong>Kişisel verilerin güvenliği:</strong> İnternette paylaştığımız bilgileri korumalıyız.</li>
+                <li><strong>Yanlış bilgi:</strong> İnternetteki her bilgi doğru değildir, kaynağını kontrol etmek gerekir.</li>
+            </ul>
+
+            <div class="bilgi-kutusu">
+                <p>
+                    <strong>İpucu:</strong> Teknolojiyi bilinçli kullanmak, onu hiç kullanmamaktan
+                    çok daha faydalıdır!
+                </p>
+            </div>
+
+            <!-- Sonraki sayfaya yönlendiren link -->
+            <p>Sırada teknolojinin en çok konuşulan konusu var: <a href="yapay-zeka.html">Yapay Zeka →</a></p>
+        </section>
+
+    </main>
+
+</body>
+</html>

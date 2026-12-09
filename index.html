@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<!-- Yukarıdaki satır tarayıcıya "bu bir HTML5 sayfasıdır" der. Her sayfanın en başında olmalıdır. -->
+
+<!-- lang="tr": sayfanın dilinin Türkçe olduğunu belirtir -->
+<html lang="tr">
+
+<head>
+    <!-- Türkçe karakterlerin (ç,ş,ğ,ü,ö,ı) düzgün görünmesi için -->
+    <meta charset="UTF-8">
+
+    <!-- Tarayıcı sekmesinde yazan başlık -->
+    <title>Teknoloji Dünyası | Ana Sayfa</title>
+
+    <!-- CSS dosyamızı bu sayfaya bağlıyoruz. Tüm tasarım bu dosyada. -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<!-- ================= BODY BÖLÜMÜ =================
+     Sayfada gördüğümüz her şey burada. -->
+<body>
+
+    <!-- ---------- ÜST KISIM VE MENÜ ----------
+         Bu kısım bütün sayfalarda aynı (kopyaladım). -->
+    <header>
+        <!-- Logo: aslında sadece bir yazı. span ile "Dünyası" kelimesini renklendirdim. -->
+        <div class="logo">Teknoloji <span>Dünyası</span></div>
+
+        <!-- nav: menü (navigation) için kullanılan etiket -->
+        <nav>
+            <!-- ul: sırasız liste, li: liste maddesi -->
+            <ul>
+                <!-- class="aktif" → şu an bu sayfadayız, CSS'te farklı renkte görünür -->
+                <li><a href="index.html" class="aktif">Ana Sayfa</a></li>
+                <li><a href="teknoloji.html">Günümüzde Teknoloji</a></li>
+                <li><a href="yapay-zeka.html">Yapay Zeka</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ---------- BÜYÜK GİRİŞ ALANI (BANNER) ---------- -->
+    <div class="banner">
+        <!-- h1: sayfanın en büyük ve en önemli başlığı. Her sayfada bir tane olur. -->
+        <h1>Teknolojinin Hızına Yetişin!</h1>
+        <p>
+            Akıllı telefonlardan yapay zekaya kadar hayatımızı değiştiren teknolojileri
+            sade ve anlaşılır bir dille anlatıyoruz.
+        </p>
+        <!-- Buton gibi görünen ama aslında bir link. Görünümü CSS'teki .buton sınıfından geliyor. -->
+        <a href="yapay-zeka.html" class="buton">Yapay Zekayı Keşfet</a>
+    </div>
+
+
+    <!-- ---------- ANA İÇERİK ---------- -->
+    <main>
+
+        <!-- section: sayfayı konulara ayırmak için kullandığım bölüm etiketi -->
+        <section>
+            <h2>Hoş Geldiniz</h2>
+
+            <!-- Resim ve yazıyı yan yana koymak için "yan-yana" sınıfını kullandım -->
+            <div class="yan-yana">
+                <!-- img: resim ekler.
+                     src = resmin yolu, alt = resim açılmazsa görünecek açıklama (önemli!) -->
+                <img src="images/bilgisayar.svg" alt="Ekranında yazılar olan bir bilgisayar çizimi">
+
+                <div>
+                    <p>
+                        Bu site, <strong>Web Teknolojileri</strong> dersi için hazırladığım kişisel
+                        bir projedir. Amacım, teknolojinin günümüzdeki yerini ve özellikle
+                        <strong>yapay zekanın</strong> bugün ulaştığı noktayı herkesin anlayabileceği
+                        şekilde anlatmak.
+                    </p>
+                    <!-- strong: yazıyı kalın ve önemli yapar -->
+                    <p>
+                        Sabah bizi uyandıran telefon alarmından, yol tarifi veren haritalara,
+                        sorularımızı cevaplayan sohbet robotlarına kadar teknoloji artık
+                        günlük hayatımızın ayrılmaz bir parçası.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+
+        <section>
+            <h2>Sitede Neler Var?</h2>
+
+            <!-- Kartlar: 3 tane kutuyu yan yana diziyorum. Düzeni CSS'teki .kartlar sınıfı yapıyor. -->
+            <div class="kartlar">
+
+                <!-- 1. kart -->
+                <div class="kart">
+                    <img src="images/telefon.svg" alt="Akıllı telefon çizimi">
+                    <h3>Günümüzde Teknoloji</h3>
+                    <p>Akıllı telefonlar, internet, bulut ve teknolojinin günlük hayata etkileri.</p>
+                    <a href="teknoloji.html">Devamını oku →</a>
+                </div>
+
+                <!-- 2. kart -->
+                <div class="kart">
+                    <img src="images/robot.svg" alt="Sevimli bir robot çizimi">
+                    <h3>Yapay Zeka</h3>
+                    <p>Yapay zeka nedir, nerelerde kullanılır ve bugün hangi noktada?</p>
+                    <a href="yapay-zeka.html">Devamını oku →</a>
+                </div>
+
+                <!-- 3. kart -->
+                <div class="kart">
+                    <img src="images/bulut.svg" alt="Bulut ve bağlantı çizimi">
+                    <h3>Bize Ulaşın</h3>
+                    <p>Görüş, öneri ve sorularınızı iletişim formu ile bana gönderebilirsiniz.</p>
+                    <a href="iletisim.html">Forma git →</a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section>
+            <h2>Biliyor muydunuz?</h2>
+            <!-- Önemli bilgiyi vurgulamak için hazırladığım mavi kutu -->
+            <div class="bilgi-kutusu">
+                <p>
+                    Dünya nüfusunun yarısından fazlası bugün internete bağlı. Yani her iki
+                    kişiden biri her gün internet kullanıyor!
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

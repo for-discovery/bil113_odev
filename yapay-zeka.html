@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Teknoloji Dünyası | Yapay Zeka</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ---------- ÜST KISIM VE MENÜ ---------- -->
+    <header>
+        <div class="logo">Teknoloji <span>Dünyası</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="teknoloji.html">Günümüzde Teknoloji</a></li>
+                <!-- Bu sayfadayız → "aktif" -->
+                <li><a href="yapay-zeka.html" class="aktif">Yapay Zeka</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- ---------- BANNER ---------- -->
+    <div class="banner">
+        <h1>Yapay Zeka</h1>
+        <p>Bilim kurgu filmlerinden çıkıp hayatımızın içine giren teknoloji.</p>
+    </div>
+
+
+    <!-- ---------- ANA İÇERİK ---------- -->
+    <main>
+        <section>
+            <h2>Yapay Zeka Nedir?</h2>
+            <div class="yan-yana">
+                <img src="images/robot.svg" alt="Robot çizimi">
+                <div>
+                    <p>
+                        <strong>Yapay zeka (YZ)</strong>, bilgisayarların insanlara özgü
+                        düşünme, öğrenme, anlama ve karar verme gibi yetenekleri
+                        taklit etmesini sağlayan teknolojidir.
+                    </p>
+                    <p>
+                        Klasik bir programda bilgisayara her adımı tek tek söyleriz. Yapay zekada
+                        ise bilgisayara çok sayıda <em>örnek</em> gösteririz ve o, bu örneklerden
+                        kendi kendine kurallar çıkarmayı öğrenir.
+                    </p>
+                    <!-- em: yazıyı eğik (italik) yapar, vurgu için kullanılır -->
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Yapay Zeka Nasıl Öğrenir?</h2>
+            <div class="yan-yana">
+                <div>
+                    <p>
+                        Günümüzdeki yapay zeka sistemlerinin çoğu <strong>yapay sinir ağları</strong>
+                        ile çalışır. Bu ağlar, insan beynindeki sinir hücrelerinden esinlenilerek
+                        tasarlanmıştır.
+                    </p>
+                    <!-- ol: numaralı liste (sırası önemli olan adımlar için) -->
+                    <ol class="liste">
+                        <li>Sisteme çok büyük miktarda veri verilir (yazı, resim, ses...).</li>
+                        <li>Sistem bu verilerdeki kalıpları bulmaya çalışır.</li>
+                        <li>Yaptığı hatalardan ders çıkararak kendini düzeltir.</li>
+                        <li>Eğitim bitince daha önce görmediği sorulara da cevap verebilir.</li>
+                    </ol>
+                </div>
+                <img src="images/beyin.svg" alt="Birbirine bağlı noktalardan oluşan sinir ağı çizimi">
+            </div>
+        </section>
+
+        <section>
+            <h2>Yapay Zeka Bugün Nerelerde?</h2>
+            <p>Farkında olmasak da yapay zekayı her gün kullanıyoruz:</p>
+
+            <div class="kartlar">
+                <div class="kart">
+                    <h3>Sohbet Asistanları</h3>
+                    <p>
+                        Sorularımızı cevaplayan, metin yazan, özet çıkaran ve kod yazmaya
+                        yardım eden yapay zeka asistanları milyonlarca kişi tarafından kullanılıyor.
+                    </p>
+                </div>
+
+                <div class="kart">
+                    <h3>Sağlık</h3>
+                    <p>
+                        Röntgen ve MR görüntülerini inceleyerek doktorlara hastalıkları erken
+                        teşhis etmede yardımcı oluyor.
+                    </p>
+                </div>
+
+                <div class="kart">
+                    <h3>Öneri Sistemleri</h3>
+                    <p>
+                        Video, müzik ve alışveriş uygulamalarının "bunu da beğenebilirsin"
+                        önerileri yapay zeka ile hazırlanıyor.
+                    </p>
+                </div>
+
+                <div class="kart">
+                    <h3>Çeviri</h3>
+                    <p>
+                        Bir yazıyı ya da konuşmayı saniyeler içinde başka bir dile çevirmek
+                        artık çok kolay.
+                    </p>
+                </div>
+
+                <div class="kart">
+                    <h3>Görsel Üretme</h3>
+                    <p>
+                        Sadece birkaç cümleyle tarif edilen bir resmi sıfırdan çizebilen
+                        yapay zeka araçları var.
+                    </p>
+                </div>
+
+                <div class="kart">
+                    <h3>Otonom Araçlar</h3>
+                    <p>
+                        Kameralar ve sensörlerle çevresini algılayıp kendi kendine sürüş
+                        yapabilen araçlar test ediliyor ve bazı şehirlerde kullanılıyor.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Yapay Zekanın Bugünkü Durumu</h2>
+            <p>
+                Son birkaç yılda yapay zeka çok hızlı gelişti. Özellikle insan gibi yazı
+                yazabilen ve konuşabilen <strong>büyük dil modelleri</strong> sayesinde yapay zeka
+                sadece mühendislerin değil, öğrencilerin, öğretmenlerin ve çalışanların da
+                günlük aracı haline geldi.
+            </p>
+            <p>
+                Bugün yapay zeka; ödev ve araştırmalarda yardımcı olmak, e-posta yazmak,
+                yazılım geliştirmek, tasarım yapmak gibi pek çok işte kullanılıyor. Hatta
+                bu web sitesi de yapay zeka yardımıyla hazırlandı!
+            </p>
+
+            <div class="bilgi-kutusu">
+                <p>
+                    <strong>Önemli:</strong> Yapay zeka çok güçlü bir araç ama her zaman haklı değildir.
+                    Bazen yanlış ya da uydurma bilgi verebilir. Bu yüzden verdiği bilgileri
+                    kontrol etmek her zaman iyi bir fikirdir.
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Fırsatlar ve Endişeler</h2>
+            <table>
+                <tr>
+                    <th>Fırsatlar 👍</th>
+                    <th>Endişeler 👎</th>
+                </tr>
+                <tr>
+                    <td>Tekrar eden işleri hızlandırır</td>
+                    <td>Bazı mesleklerin değişmesine yol açabilir</td>
+                </tr>
+                <tr>
+                    <td>Hastalıkların erken teşhisine yardım eder</td>
+                    <td>Kişisel verilerin gizliliği konusunda riskler var</td>
+                </tr>
+                <tr>
+                    <td>Herkese kişisel bir öğretmen gibi destek olabilir</td>
+                    <td>Yanlış bilgi ve sahte içerik üretilebilir</td>
+                </tr>
+                <tr>
+                    <td>Bilimsel araştırmaları hızlandırır</td>
+                    <td>Aşırı bağımlılık, kendi düşünme becerimizi zayıflatabilir</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>Gelecekte Bizi Neler Bekliyor?</h2>
+            <p>
+                Uzmanlara göre yapay zeka önümüzdeki yıllarda eğitimden sağlığa, ulaşımdan
+                sanata kadar her alanda daha fazla yer alacak. Önemli olan, bu teknolojiyi
+                insanlara faydalı olacak şekilde, <strong>etik ve sorumlu</strong> bir biçimde kullanmak.
+            </p>
+            <p>
+                Bu konudaki düşüncelerinizi merak ediyorum. <a href="iletisim.html">İletişim formunu</a>
+                doldurarak bana yazabilirsiniz.
+            </p>
+        </section>
+
+    </main>
+
+</body>
+</html>

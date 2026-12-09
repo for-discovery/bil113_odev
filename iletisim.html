@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Teknoloji Dünyası | İletişim</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!--üst kısım ve menümüz -->
+    <header>
+        <div class="logo">Teknoloji <span>Dünyası</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="teknoloji.html">Günümüzde Teknoloji</a></li>
+                <li><a href="yapay-zeka.html">Yapay Zeka</a></li>
+                <li><a href="iletisim.html" class="aktif">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="banner">
+        <h1>İletişim</h1>
+        <p>Görüşleriniz benim için değerli. Aşağıdaki formu doldurarak bana ulaşabilirsiniz.</p>
+    </div>
+
+    <main>
+        <section>
+            <h2>İletişim Formu</h2>
+            <p>Yıldızlı (*) alanların doldurulması zorunludur.</p>
+
+            <!-- form: kullanıcıdan bilgi almak için kullanılır.
+                 action: form gönderilince bilgilerin gideceği adres.
+                 bu programda backend olmadığı için # koyuldu. bilgiler bir yere gitmiyor
+                 method="post": bilgiler adres çubuğunda görünmeden gönderilir. 
+            -->
+            <form action="#" method="post">
+
+                <!-- label: kutunun ne olduğunu yazan etiket.
+                     for="ad" ile id="ad" olan kutuya bağlanır. Etikete tıklayınca kutu seçilir. -->
+                <label for="ad">Adınız Soyadınız *</label>
+
+                <input type="text" id="ad" name="ad" placeholder="Örn: Samet Bahat" required>
+
+                <label for="eposta">E-posta Adresiniz *</label>
+                <!-- type="email": tarayıcı, içinde @ olup olmadığını kendisi kontrol eder -->
+                <input type="email" id="eposta" name="eposta" placeholder="ornek@mail.com" required>
+
+                <label for="konu">Konu</label>
+                <!-- select: açılır seçim listesi, option: listedeki her bir seçenek -->
+                <select id="konu" name="konu">
+                    <option value="genel">Genel</option>
+                    <option value="teknoloji">Teknoloji</option>
+                    <option value="yapay-zeka">Yapay Zeka</option>
+                    <option value="oneri">Site hakkında öneri</option>
+                </select>
+
+                <!-- Radyo butonları: birden fazla seçenekten SADECE BİRİ seçilebilir.
+                     Hepsinin name değeri aynı olmalı ("yz-kullanim"), yoksa hepsi aynı anda seçilir. -->
+                <label>Yapay zeka araçlarını ne sıklıkla kullanıyorsunuz?</label>
+                <div class="secenekler">
+                    <input type="radio" id="hergun" name="yz-kullanim" value="hergun">
+                    <label for="hergun">Her gün</label>
+
+                    <input type="radio" id="bazen" name="yz-kullanim" value="bazen">
+                    <label for="bazen">Bazen</label>
+
+                    <input type="radio" id="hic" name="yz-kullanim" value="hic">
+                    <label for="hic">Hiç</label>
+                </div>
+
+                <label for="mesaj">Mesajınız *</label>
+                <!-- textarea: çok satırlı büyük yazı alanı. rows = kaç satır yüksekliğinde olacağı -->
+                <textarea id="mesaj" name="mesaj" rows="6" placeholder="Mesajınızı buraya yazın..." required></textarea>
+
+                <!-- checkbox: işaretlenebilen kutucuk -->
+                <div class="secenekler">
+                    <input type="checkbox" id="bulten" name="bulten">
+                    <label for="bulten">Yeni yazılardan haberdar olmak istiyorum</label>
+                </div>
+
+                <!-- type="submit": formu gönderen buton -->
+                <button type="submit">Gönder</button>
+            </form>
+        </section>
+
+
+        <section>
+            <h2>Diğer Bilgiler</h2>
+            <div class="bilgi-kutusu">
+                <p><strong>Proje:</strong> Web Teknolojileri Kişisel Deneyim Projesi</p>
+                <!-- mailto: tıklanınca bilgisayardaki e-posta programını açarız -->
+                <p><strong>E-posta:</strong> <a href="mailto:26120205061@ismu.edu.tr">26120205061@ismu.edu.tr</a></p>
+                <p><strong>Konum:</strong> Türkiye</p>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
