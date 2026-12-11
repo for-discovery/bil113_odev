@@ -1,1 +1,332 @@
+/* =========================================================
+   TEKNOLOJİ DÜNYASI - ORTAK STİL DOSYASI (style.css)
+   Bu dosya bütün HTML sayfalarına bağlıdır.
+   Burada yaptığım bir değişiklik tüm sayfalarda görünür.
+   ========================================================= */
+
+
+/* ---------- 1) GENEL AYARLAR ---------- */
+
+/* "*" işareti sayfadaki BÜTÜN elemanları seçer.
+   Tarayıcıların kendi verdiği boşlukları sıfırlıyorum. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Kutunun genişliğine kenarlık ve iç boşluk da dahil edilsin */
+}
+
+/* body: sayfanın tamamı */
+body {
+    font-family: Arial, Helvetica, sans-serif; /* Okunması kolay bir yazı tipi */
+    background-color: #f2f4f8;                /* Açık gri arka plan */
+    color: #222222;                           /* Yazı rengi: koyu gri */
+    line-height: 1.6;                         /* Satır arası boşluk (okumayı kolaylaştırır) */
+}
+
+/* Bağlantıların (linklerin) genel görünümü */
+a {
+    color: #1e6fd9;          /* Mavi renk */
+    text-decoration: none;   /* Altındaki çizgiyi kaldırdım */
+}
+
+/* Fare linkin üzerine gelince altı çizilsin */
+a:hover {
+    text-decoration: underline;
+}
+
+/* Görseller kutusundan taşmasın diye */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* ---------- 2) ÜST KISIM (HEADER) VE MENÜ ---------- */
+
+header {
+    background-color: #0b1a33;  /* Koyu lacivert */
+    color: white;
+    padding: 15px 30px;
+    /* Flex: logoyu sola, menüyü sağa yan yana dizmek için kullandım */
+    display: flex;
+    justify-content: space-between; /* İki eleman arasına boşluk koy */
+    align-items: center;            /* Dikeyde ortala */
+    flex-wrap: wrap;                /* Ekran daralırsa alt satıra geçsin */
+}
+
+/* Logo yazısı */
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Logodaki "Dünyası" kelimesini farklı renk yapmak için */
+.logo span {
+    color: #4fc3f7; /* Açık mavi */
+}
+
+/* Menü listesi: maddeleri yan yana diziyorum */
+nav ul {
+    list-style: none;  /* Liste başındaki noktaları kaldır */
+    display: flex;     /* Yan yana diz */
+    gap: 10px;         /* Aralarına 10px boşluk */
+    flex-wrap: wrap;
+}
+
+/* Menüdeki her bir link */
+nav a {
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;  /* Köşeleri yuvarlat */
+    display: block;
+}
+
+/* Fare menü linkinin üzerine gelince */
+nav a:hover {
+    background-color: #1e3a66;
+    text-decoration: none;
+}
+
+/* Şu an hangi sayfadaysak o menü linki farklı görünsün.
+   HTML'de o linke class="aktif" yazdım. */
+nav a.aktif {
+    background-color: #4fc3f7;
+    color: #0b1a33;
+    font-weight: bold;
+}
+
+
+/* ---------- 3) BÜYÜK GİRİŞ ALANI (HERO / BANNER) ---------- */
+
+.banner {
+    /* İki renk arasında geçiş yapan arka plan (gradient) */
+    background: linear-gradient(135deg, #0b1a33, #1e6fd9);
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.banner h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    font-size: 18px;
+    max-width: 700px;   /* Yazı çok uzamasın */
+    margin: 0 auto;     /* "auto" ile ortaya alıyorum */
+}
+
+/* Banner içindeki buton */
+.buton {
+    display: inline-block;
+    margin-top: 25px;
+    background-color: #4fc3f7;
+    color: #0b1a33;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.buton:hover {
+    background-color: white;
+    text-decoration: none;
+}
+
+
+/* ---------- 4) ANA İÇERİK ALANI ---------- */
+
+/* main: sayfanın ana içeriği. Ortada ve belli bir genişlikte dursun. */
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* Bölüm başlıkları */
+main h2 {
+    color: #0b1a33;
+    font-size: 28px;
+    margin-bottom: 15px;
+    /* Başlığın altına renkli bir çizgi */
+    border-bottom: 3px solid #4fc3f7;
+    padding-bottom: 5px;
+    display: inline-block;
+}
+
+main h3 {
+    color: #1e6fd9;
+    margin-bottom: 10px;
+}
+
+/* Paragraflar arasında boşluk */
+main p {
+    margin-bottom: 15px;
+}
+
+/* Her bir içerik bölümü arasında boşluk */
+section {
+    margin-bottom: 50px;
+}
+
+
+/* ---------- 5) KARTLAR ---------- */
+
+/* Kartları yan yana dizen kutu.
+   Grid: elemanları tablo gibi satır-sütun halinde dizer. */
+.kartlar {
+    display: grid;
+    /* Ekrana sığdığı kadar sütun aç, her biri en az 250px olsun */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* Tek bir kart */
+.kart {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1); /* Hafif gölge */
+}
+
+.kart img {
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+
+/* ---------- 6) RESİM + YAZI YAN YANA ---------- */
+
+.yan-yana {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    flex-wrap: wrap;  /* Küçük ekranda alt alta geçsin */
+}
+
+/* İçindeki her parça eşit yer kaplasın */
+.yan-yana > div,
+.yan-yana > img {
+    flex: 1;
+    min-width: 280px;
+}
+
+.yan-yana img {
+    border-radius: 10px;
+}
+
+
+/* ---------- 7) BİLGİ KUTUSU ---------- */
+
+/* Önemli bir bilgiyi vurgulamak için kullandığım kutu */
+.bilgi-kutusu {
+    background-color: #e3f4fd;
+    border-left: 5px solid #1e6fd9;  /* Sol tarafta kalın mavi çizgi */
+    padding: 15px 20px;
+    border-radius: 5px;
+    margin: 20px 0;
+}
+
+
+/* ---------- 8) LİSTELER ---------- */
+
+/* Ana içerikteki listeler (ul = madde işaretli, ol = numaralı) */
+main .liste {
+    margin: 10px 0 20px 25px;  /* Soldan biraz içeri */
+}
+
+main .liste li {
+    margin-bottom: 8px;
+}
+
+
+/* ---------- 9) TABLO ---------- */
+
+table {
+    width: 100%;
+    border-collapse: collapse;  /* Hücre kenarlıkları tek çizgi olsun */
+    background-color: white;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 12px;
+    text-align: left;
+}
+
+/* Tablonun başlık satırı */
+th {
+    background-color: #0b1a33;
+    color: white;
+}
+
+/* Tek numaralı satırları hafif gri yap (okumayı kolaylaştırır) */
+tr:nth-child(even) {
+    background-color: #f5f7fa;
+}
+
+
+/* ---------- 10) FORM (İLETİŞİM SAYFASI) ---------- */
+
+form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    max-width: 650px;
+}
+
+/* Her etiket (label) kendi satırında dursun */
+form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    margin-top: 15px;
+}
+
+/* Yazı kutuları, seçim kutusu ve büyük metin alanı aynı görünsün */
+form input[type="text"],
+form input[type="email"],
+form select,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bbbbbb;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: inherit;  /* Sayfanın yazı tipini kullansın */
+}
+
+/* Kullanıcı bir kutuya tıklayınca kenarı mavi olsun */
+form input:focus,
+form select:focus,
+form textarea:focus {
+    border-color: #1e6fd9;
+    outline: none;
+}
+
+/* Radyo butonları ve onay kutusu satırı */
+.secenekler label {
+    display: inline;
+    font-weight: normal;
+    margin-right: 15px;
+}
+
+/* Gönder butonu */
+form button {
+    margin-top: 20px;
+    background-color: #1e6fd9;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    border-radius: 25px;
+    cursor: pointer;  /* Fare üzerine gelince el işareti çıksın */
+}
+
+form button:hover {
+    background-color: #0b1a33;
+}
 
